@@ -1,0 +1,6 @@
+def ajouter_capteur(identifiant, emplacement): 
+    print("Ajout d'un capteur") 
+    print("Identifiant :", identifiant) 
+    print("Emplacement :", emplacement) 
+ 
+ajouter_capteur("CAP001", "Atelier 1") 
